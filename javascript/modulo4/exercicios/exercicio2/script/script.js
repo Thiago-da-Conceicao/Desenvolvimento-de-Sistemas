@@ -15,7 +15,10 @@ function verificar() {
 
   let genero = "";
   let idade = ano - AnoDigitado;
+
+  // Cria uma tag imagem pelo proprio Js 
   let elImagem = document.createElement("img");
+  // aplica o id da tag criada
   elImagem.setAttribute("id", "imagens");
 
   if (elsex[0].checked) {
