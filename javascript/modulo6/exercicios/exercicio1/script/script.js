@@ -3,6 +3,15 @@ const elLista = document.getElementById('lista')
 const elResposta = document.getElementById('resposta')
 let vetor = []
 
+
+function limpar() {
+    vetor = []
+    elLista.innerHTML = ''
+    elResposta.innerHTML = ''
+    elNumero.value = ''
+    elNumero.focus()
+}
+
 // Verificação para saber se esta entre 1 e 100
 function isNumero(n) {
     if (Number(n) >= 1 && Number(n) <= 100) {
@@ -70,4 +79,5 @@ function finalizar() {
             <p>Média dos valores: ${media.toFixed(2)}</p>
         `
     }
+
 }
